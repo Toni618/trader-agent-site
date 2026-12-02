@@ -1,0 +1,44 @@
+name: Publish public installer
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/publish-installer.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download private installer and verify checksum
+        env:
+          GH_TOKEN: ${{ secrets.SOURCE_REPO_TOKEN }}
+        run: |
+          set -euo pipefail
+          mkdir -p dist
+          gh release download v1.3.0 \
+            --repo Toni618/trading-agent \
+            --pattern 'TradingAgent-Setup-1.3.0.exe' \
+            --dir dist
+          echo '3ACEB94D61224F7B5B29F098B849F290BA4F4F15A87E5939EFCBB8A21BEAFDA8  dist/TradingAgent-Setup-1.3.0.exe' | sha256sum --check
+
+      - name: Create or update public download release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag='app-v1.3.0'
+          repo='Toni618/trader-agent-site'
+          file='dist/TradingAgent-Setup-1.3.0.exe'
+          if gh release view "$tag" --repo "$repo" >/dev/null 2>&1; then
+            gh release upload "$tag" "$file" --repo "$repo" --clobber
+          else
+            gh release create "$tag" "$file" \
+              --repo "$repo" \
+              --title 'Trader Agent v1.3.0 - Windows Installer' \
+              --notes 'Windows installer only. No license is included or assigned. A license must be purchased separately from @Nameton618.'
+          fi
