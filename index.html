@@ -1,79 +1,111 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de" dir="ltr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#080d0c">
-<meta name="description" content="Trader Agent — an independent software project exploring trading tools, automation, and risk-aware decision support.">
-<title>Trader Agent — Software Engineering Project</title>
+<meta name="description" content="Trader Agent — Ein unabhängiges Softwareentwicklungsprojekt für Marktanalyse und Automatisierung.">
+<title>Trader Agent — Softwareprojekt</title>
 <link rel="icon" type="image/svg+xml" href="./favicon.svg">
-<link rel="apple-touch-icon" href="./favicon.svg">
 <style>
-:root{color-scheme:dark;--bg:#080d0c;--panel:#101917;--line:#20332d;--text:#edf5f0;--muted:#9aaca3;--green:#55e6a5;--green2:#a1f5ca;--max:1120px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12}.brand{font-weight:850;letter-spacing:-.7px;font-size:19px}.brand span{color:var(--green)}.links{display:flex;gap:25px;color:var(--muted);font-size:13px}.links a:hover{color:var(--green)}.hero{padding:105px 0 90px;display:grid;grid-template-columns:1.15fr .85fr;gap:65px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--green);font-size:12px;letter-spacing:2px;text-transform:uppercase;font-weight:800}.dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 14px var(--green)}h1{font-size:clamp(43px,6.2vw,76px);line-height:1.04;letter-spacing:-4px;margin:22px 0}.gradient{background:linear-gradient(100deg,#fff 15%,#7cebb5 85%);color:transparent;background-clip:text}.lead{max-width:620px;color:var(--muted);font-size:17px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;padding:12px 19px;border-radius:9px;border:1px solid var(--line);font-size:13px;font-weight:750;transition:.2s}.btn.primary{background:var(--green);color:#06120c;border-color:var(--green)}.btn:hover{transform:translateY(-2px);border-color:var(--green)}.visual{border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#13231d,#0c1311);padding:22px;box-shadow:0 25px 90px #0007}.visual-head{display:flex;justify-content:space-between;color:var(--muted);font-size:11px}.status{color:var(--green)}.chart{width:100%;height:auto;margin:22px 0 12px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.stat{background:#ffffff06;padding:12px;border-radius:9px}.stat b{display:block;font-size:16px}.stat small{color:var(--muted);font-size:10px}.section{padding:82px 0;border-top:1px solid #ffffff10}.kicker{color:var(--green);font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase}h2{font-size:clamp(29px,4vw,43px);letter-spacing:-1.6px;line-height:1.15;margin:12px 0 17px}.intro{color:var(--muted);max-width:680px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:32px}.card{padding:23px;border:1px solid var(--line);border-radius:13px;background:var(--panel)}.card .num{color:var(--green);font-size:12px;font-weight:800}.card h3{font-size:17px;margin:13px 0 7px}.card p{font-size:13px;color:var(--muted);margin:0}.split{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:start}.steps{display:grid;gap:15px}.step{display:flex;gap:15px;padding:17px;border-bottom:1px solid var(--line)}.step b{color:var(--green);font-size:13px}.step p{margin:0;color:var(--muted);font-size:13px}.stack{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}.tag{border:1px solid var(--line);border-radius:7px;padding:7px 11px;color:#c5d5cd;font-size:12px}.callout{border:1px solid #39785b;background:#102019;border-radius:15px;padding:27px;margin-top:28px}.callout p{color:#b4c8bd;font-size:13px;margin-bottom:0}.footer{padding:35px 0;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer a{color:var(--green)}.disclaimer{font-size:11px;color:#80948a;margin-top:16px}
-@media(max-width:760px){.hero{grid-template-columns:1fr;padding:70px 0;gap:35px}.links{gap:12px;font-size:11px}.grid{grid-template-columns:1fr}.split{grid-template-columns:1fr;gap:30px}h1{letter-spacing:-2.5px}.section{padding:60px 0}.wrap{width:min(var(--max),calc(100% - 32px))}.nav{height:66px}}
+:root{color-scheme:dark;--bg:#080d0c;--panel:#101917;--line:#20332d;--text:#edf5f0;--muted:#a1b2a9;--green:#55e6a5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif;line-height:1.8}a{color:inherit;text-decoration:none}.wrap{width:min(1100px,calc(100% - 40px));margin:auto}
+nav{height:75px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff15}.brand{font-size:20px;font-weight:900;letter-spacing:-1px}.brand span{color:var(--green)}.links{display:flex;align-items:center;gap:22px;color:var(--muted);font-size:13px}.links a:hover{color:var(--green)}button,.btn{border:1px solid var(--line);border-radius:9px;padding:10px 16px;background:#14231d;color:var(--green);font-weight:bold;cursor:pointer;font-size:13px}.hero{padding:90px 0;display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}.eyebrow,.kicker{color:var(--green);font-size:12px;font-weight:800;letter-spacing:1.5px}.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--green);margin:0 7px}h1{font-size:clamp(42px,6vw,72px);line-height:1.12;letter-spacing:-2px;margin:20px 0}.gradient{background:linear-gradient(90deg,#fff,#70e9ae);color:transparent;background-clip:text}.lead,.intro{color:var(--muted);font-size:16px;max-width:680px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.primary{background:var(--green);color:#07120c;border-color:var(--green)}.visual,.card,.callout{border:1px solid var(--line);background:var(--panel);border-radius:15px;padding:22px}.visual{background:linear-gradient(145deg,#13231d,#0c1311)}.visual-head{display:flex;justify-content:space-between;color:var(--muted);font-size:11px}.status{color:var(--green)}.chart{width:100%;margin:20px 0}.stats,.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.stat{padding:12px;background:#ffffff08;border-radius:9px}.stat b,.stat small{display:block}.stat small{color:var(--muted);font-size:11px}.section{padding:75px 0;border-top:1px solid #ffffff12}h2{font-size:clamp(28px,4vw,42px);line-height:1.25;margin:12px 0}.grid{margin-top:30px}.card h3{margin:8px 0}.card p,.step p,.callout p{color:var(--muted);font-size:14px}.num{color:var(--green);font-size:12px;font-weight:bold}.split{display:grid;grid-template-columns:1fr 1fr;gap:45px}.steps{display:grid;gap:12px}.step{display:flex;gap:15px;border-bottom:1px solid var(--line);padding:12px}.step p{margin:0}.tag{display:inline-block;border:1px solid var(--line);padding:5px 10px;border-radius:7px;margin:5px;font-size:12px;color:#c5d5cd}.callout{margin-top:25px;border-color:#39785b;background:#102019}.footer{padding:30px 0;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;color:var(--muted);font-size:12px}
+body[dir="rtl"]{font-family:Tahoma,"Vazirmatn",Arial,sans-serif}body[dir="rtl"] h1{letter-spacing:0}body[dir="rtl"] .links{letter-spacing:0}body[dir="rtl"] .step{flex-direction:row}body[dir="rtl"] .visual-head{direction:rtl}
+@media(max-width:760px){.hero,.split{grid-template-columns:1fr}.hero{padding:60px 0}.grid{grid-template-columns:1fr}.links{gap:9px;font-size:11px}.links a{display:none}.section{padding:55px 0}.wrap{width:calc(100% - 30px)}}
 </style>
 </head>
 <body>
-<header class="wrap nav">
+<header class="wrap">
+<nav>
 <a class="brand" href="#">TRADER<span>.</span>AGENT</a>
-<nav class="links"><a href="#overview">Overview</a><a href="#engineering">Engineering</a><a href="#project">Project</a><a href="#contact">Contact</a></nav>
+<div class="links">
+<a href="#overview" data-de="Überblick" data-fa="معرفی پروژه">Überblick</a>
+<a href="#engineering" data-de="Entwicklung" data-fa="مهندسی">Entwicklung</a>
+<a href="#project" data-de="Projekt" data-fa="درباره پروژه">Projekt</a>
+<a href="#contact" data-de="Kontakt" data-fa="ارتباط">Kontakt</a>
+<button id="langToggle" type="button">فارسی</button>
+</div>
+</nav>
 </header>
 <main>
 <section class="wrap hero">
 <div>
-<div class="eyebrow"><span class="dot"></span> Independent software project</div>
-<h1>Building smarter tools for <span class="gradient">market analysis.</span></h1>
-<p class="lead">Trader Agent is a software engineering project exploring how thoughtful interfaces, structured analysis, and automation can support more informed trading workflows.</p>
+<div class="eyebrow"><span class="dot"></span><span data-de="UNABHÄNGIGES SOFTWAREPROJEKT" data-fa="پروژه مستقل نرم‌افزاری">UNABHÄNGIGES SOFTWAREPROJEKT</span></div>
+<h1><span data-de="Intelligentere Werkzeuge für" data-fa="ساخت ابزارهای هوشمندتر برای">Intelligentere Werkzeuge für</span> <span class="gradient" data-de="Marktanalyse." data-fa="تحلیل بازار.">Marktanalyse.</span></h1>
+<p class="lead" data-de="Trader Agent ist ein unabhängiges Softwareentwicklungsprojekt. Es untersucht, wie strukturierte Analysen, moderne Benutzeroberflächen und Automatisierung Arbeitsabläufe im Bereich Finanztechnologie unterstützen können." data-fa="Trader Agent یک پروژه مستقل توسعه نرم‌افزار است که بررسی می‌کند چگونه تحلیل ساختاریافته، رابط کاربری مدرن و خودکارسازی می‌توانند فرایندهای حوزه فناوری مالی را بهبود دهند.">Trader Agent ist ein unabhängiges Softwareentwicklungsprojekt.</p>
 <div class="actions">
-<a class="btn primary" href="https://github.com/Toni618/trading-agent" target="_blank" rel="noopener">Explore source code ↗</a>
-<a class="btn" href="#overview">Discover the project</a>
+<a class="btn primary" href="https://github.com/Toni618/trading-agent" target="_blank" rel="noopener" data-de="Quellcode ansehen ↗" data-fa="مشاهده کد منبع ↗">Quellcode ansehen ↗</a>
+<a class="btn" href="#overview" data-de="Projekt entdecken" data-fa="آشنایی با پروژه">Projekt entdecken</a>
 </div>
 </div>
-<div class="visual" aria-label="Illustrative market chart">
-<div class="visual-head"><span>MARKET ANALYSIS / CONCEPT</span><span class="status">● VISUAL PREVIEW</span></div>
-<svg class="chart" viewBox="0 0 500 230" role="img" aria-label="Illustrative rising and falling market chart">
+<div class="visual">
+<div class="visual-head"><span data-de="MARKTANALYSE / KONZEPT" data-fa="تحلیل بازار / نمای مفهومی">MARKTANALYSE / KONZEPT</span><span class="status">● PREVIEW</span></div>
+<svg class="chart" viewBox="0 0 500 220" role="img" aria-label="Illustrative market chart">
 <defs><linearGradient id="area" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#55e6a5" stop-opacity=".25"/><stop offset="1" stop-color="#55e6a5" stop-opacity="0"/></linearGradient></defs>
-<g stroke="#ffffff12" stroke-width="1"><path d="M0 35H500M0 85H500M0 135H500M0 185H500"/></g>
+<g stroke="#ffffff16"><path d="M0 40H500M0 90H500M0 140H500M0 190H500"/></g>
 <path d="M0 175 L35 153 L70 165 L105 112 L140 128 L175 90 L210 112 L245 72 L280 98 L315 54 L350 76 L385 35 L420 58 L455 22 L500 39 L500 220 L0 220Z" fill="url(#area)"/>
-<path d="M0 175 L35 153 L70 165 L105 112 L140 128 L175 90 L210 112 L245 72 L280 98 L315 54 L350 76 L385 35 L420 58 L455 22 L500 39" fill="none" stroke="#55e6a5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 175 L35 153 L70 165 L105 112 L140 128 L175 90 L210 112 L245 72 L280 98 L315 54 L350 76 L385 35 L420 58 L455 22 L500 39" fill="none" stroke="#55e6a5" stroke-width="3" stroke-linecap="round"/>
 </svg>
-<div class="stats"><div class="stat"><b>Analysis</b><small>Core focus</small></div><div class="stat"><b>Automation</b><small>Exploration</small></div><div class="stat"><b>Risk-aware</b><small>Design principle</small></div></div>
-<p class="disclaimer">Illustrative graphic only — not live market data or a performance result.</p>
+<div class="stats">
+<div class="stat"><b data-de="Analyse" data-fa="تحلیل">Analyse</b><small data-de="Schwerpunkt" data-fa="تمرکز اصلی">Schwerpunkt</small></div>
+<div class="stat"><b data-de="Automation" data-fa="خودکارسازی">Automation</b><small data-de="Erkundung" data-fa="زمینه توسعه">Erkundung</small></div>
+<div class="stat"><b data-de="Risikobewusst" data-fa="توجه به ریسک">Risikobewusst</b><small data-de="Grundprinzip" data-fa="اصل طراحی">Grundprinzip</small></div>
+</div>
+<p class="disclaimer" data-de="Nur eine illustrative Grafik – keine Live-Marktdaten und kein Leistungsnachweis." data-fa="این نمودار صرفاً نمایشی است؛ داده زنده بازار یا نتیجه عملکرد واقعی نیست.">Nur eine illustrative Grafik.</p>
 </div>
 </section>
 <section class="section" id="overview"><div class="wrap">
-<div class="kicker">01 / Project overview</div><h2>Software with a clear purpose.</h2>
-<p class="intro">The project investigates the intersection of software development and financial technology. Its goal is to create a structured environment for exploring market information and trading-related workflows, with clarity and responsible design as priorities.</p>
+<div class="kicker" data-de="01 / PROJEKTÜBERBLICK" data-fa="۰۱ / معرفی پروژه">01 / PROJEKTÜBERBLICK</div>
+<h2 data-de="Softwareentwicklung mit einem klaren Ziel." data-fa="توسعه نرم‌افزار با هدفی مشخص.">Softwareentwicklung mit einem klaren Ziel.</h2>
+<p class="intro" data-de="Das Projekt beschäftigt sich mit der Schnittstelle zwischen Softwareentwicklung und Finanztechnologie. Im Mittelpunkt stehen verständliche Arbeitsabläufe, nachvollziehbare Informationen und verantwortungsbewusstes Design." data-fa="این پروژه در نقطه تلاقی توسعه نرم‌افزار و فناوری مالی قرار دارد. تمرکز آن بر فرایندهای قابل فهم، اطلاعات شفاف و طراحی مسئولانه است.">Das Projekt beschäftigt sich mit der Schnittstelle zwischen Softwareentwicklung und Finanztechnologie.</p>
 <div class="grid">
-<article class="card"><span class="num">01 — ANALYSIS</span><h3>Structured information</h3><p>Organizing market-related inputs into a workflow that is easier to inspect, understand, and improve.</p></article>
-<article class="card"><span class="num">02 — AUTOMATION</span><h3>Engineering workflows</h3><p>Exploring how software can reduce repetitive steps and make processes more consistent.</p></article>
-<article class="card"><span class="num">03 — RESPONSIBILITY</span><h3>Risk-aware thinking</h3><p>Keeping uncertainty, limitations, and risk visible rather than presenting automated output as certainty.</p></article>
+<article class="card"><span class="num">01 — ANALYSE</span><h3 data-de="Strukturierte Informationen" data-fa="اطلاعات ساختاریافته">Strukturierte Informationen</h3><p data-de="Marktbezogene Informationen so organisieren, dass sie leichter geprüft und verstanden werden können." data-fa="سازمان‌دهی اطلاعات مرتبط با بازار به شکلی که بررسی و درک آن‌ها آسان‌تر باشد.">Informationen organisieren.</p></article>
+<article class="card"><span class="num">02 — AUTOMATION</span><h3 data-de="Technische Arbeitsabläufe" data-fa="فرایندهای خودکار">Technische Arbeitsabläufe</h3><p data-de="Untersuchen, wie Software wiederkehrende Aufgaben vereinfachen und Prozesse konsistenter machen kann." data-fa="بررسی نقش نرم‌افزار در ساده‌سازی کارهای تکراری و منظم‌تر کردن فرایندها.">Automatisierung untersuchen.</p></article>
+<article class="card"><span class="num">03 — VERANTWORTUNG</span><h3 data-de="Risikobewusstes Denken" data-fa="تفکر مبتنی بر مدیریت ریسک">Risikobewusstes Denken</h3><p data-de="Unsicherheiten und Grenzen sichtbar machen, statt automatisierte Ergebnisse als Gewissheit darzustellen." data-fa="نمایان کردن عدم قطعیت‌ها و محدودیت‌ها به‌جای نمایش نتایج خودکار به‌عنوان حقیقت قطعی.">Risiken sichtbar machen.</p></article>
 </div>
 </div></section>
 <section class="section" id="engineering"><div class="wrap split">
-<div><div class="kicker">02 / Engineering approach</div><h2>Learn, build, test, improve.</h2><p class="intro">The project is developed as an iterative learning and engineering exercise. Each improvement should be traceable, testable, and documented.</p>
-<div class="stack"><span class="tag">Software development</span><span class="tag">Git & GitHub</span><span class="tag">Testing</span><span class="tag">Problem solving</span><span class="tag">Financial technology</span></div>
+<div><div class="kicker" data-de="02 / ENTWICKLUNGSANSATZ" data-fa="۰۲ / رویکرد مهندسی">02 / ENTWICKLUNGSANSATZ</div>
+<h2 data-de="Lernen. Entwickeln. Testen. Verbessern." data-fa="یادگیری، ساخت، آزمایش و بهبود.">Lernen. Entwickeln. Testen. Verbessern.</h2>
+<p class="intro" data-de="Das Projekt wird schrittweise als Lern- und Entwicklungsprojekt aufgebaut. Änderungen sollen nachvollziehbar, überprüfbar und dokumentiert sein." data-fa="این پروژه به‌صورت مرحله‌ای و با رویکرد یادگیری و مهندسی توسعه داده می‌شود. تغییرات باید قابل پیگیری، آزمایش و مستندسازی باشند.">Das Projekt wird schrittweise aufgebaut.</p>
+<div><span class="tag">Softwareentwicklung</span><span class="tag">Git & GitHub</span><span class="tag">Testing</span><span class="tag">Problemlösung</span><span class="tag">FinTech</span></div>
 </div>
 <div class="steps">
-<div class="step"><b>01</b><p><strong>Understand the problem</strong><br>Define the intended user workflow and its constraints.</p></div>
-<div class="step"><b>02</b><p><strong>Design a solution</strong><br>Break the work into understandable software components.</p></div>
-<div class="step"><b>03</b><p><strong>Implement and test</strong><br>Validate changes and investigate failures instead of assuming success.</p></div>
-<div class="step"><b>04</b><p><strong>Document and iterate</strong><br>Use source control and clear documentation to support future development.</p></div>
+<div class="step"><b>01</b><p><strong data-de="Problem verstehen" data-fa="درک مسئله">Problem verstehen</strong><br><span data-de="Anforderungen und Grenzen des Arbeitsablaufs definieren." data-fa="نیازها و محدودیت‌های فرایند موردنظر را مشخص کن.">Anforderungen definieren.</span></p></div>
+<div class="step"><b>02</b><p><strong data-de="Lösung entwerfen" data-fa="طراحی راه‌حل">Lösung entwerfen</strong><br><span data-de="Die Aufgabe in verständliche Softwarekomponenten aufteilen." data-fa="مسئله را به بخش‌های نرم‌افزاری قابل فهم تقسیم کن.">Softwarekomponenten planen.</span></p></div>
+<div class="step"><b>03</b><p><strong data-de="Implementieren und testen" data-fa="پیاده‌سازی و آزمایش">Implementieren und testen</strong><br><span data-de="Änderungen überprüfen und Fehler systematisch untersuchen." data-fa="تغییرات را بررسی و خطاها را به‌صورت اصولی تحلیل کن.">Änderungen überprüfen.</span></p></div>
+<div class="step"><b>04</b><p><strong data-de="Dokumentieren und verbessern" data-fa="مستندسازی و بهبود">Dokumentieren und verbessern</strong><br><span data-de="Versionsverwaltung und Dokumentation für die Weiterentwicklung nutzen." data-fa="از کنترل نسخه و مستندسازی برای توسعه آینده استفاده کن.">Weiterentwicklung ermöglichen.</span></p></div>
 </div>
 </div></section>
 <section class="section" id="project"><div class="wrap">
-<div class="kicker">03 / Project record</div><h2>An evolving engineering portfolio piece.</h2>
-<p class="intro">Trader Agent is presented as an ongoing independent project. The source repository is the place to review its actual implementation, development history, and current capabilities.</p>
-<div class="callout"><strong>Transparency matters.</strong><p>No profitability, investment return, or live trading performance is claimed on this page. Features and technical details should be evaluated against the current source code and project documentation.</p></div>
-<div class="actions"><a class="btn primary" href="https://github.com/Toni618/trading-agent" target="_blank" rel="noopener">View GitHub repository ↗</a><a class="btn" href="https://github.com/Toni618" target="_blank" rel="noopener">Developer profile ↗</a></div>
+<div class="kicker" data-de="03 / PROJEKTSTATUS" data-fa="۰۳ / وضعیت پروژه">03 / PROJEKTSTATUS</div>
+<h2 data-de="Ein wachsendes Softwareprojekt." data-fa="یک پروژه نرم‌افزاری در حال توسعه.">Ein wachsendes Softwareprojekt.</h2>
+<p class="intro" data-de="Trader Agent ist ein fortlaufendes unabhängiges Projekt. Das Repository dokumentiert die tatsächliche Implementierung, den Entwicklungsverlauf und die verfügbaren Funktionen." data-fa="Trader Agent یک پروژه مستقل و در حال توسعه است. مخزن کد آن محل بررسی پیاده‌سازی واقعی، روند توسعه و قابلیت‌های موجود است.">Trader Agent ist ein fortlaufendes Projekt.</p>
+<div class="callout"><strong data-de="Transparenz ist wichtig." data-fa="شفافیت اهمیت دارد.">Transparenz ist wichtig.</strong><p data-de="Auf dieser Website werden keine Gewinne, Renditen oder realen Handelsergebnisse behauptet. Funktionen und technische Details sollten anhand des aktuellen Quellcodes und der Dokumentation geprüft werden." data-fa="در این وب‌سایت هیچ ادعایی درباره سود، بازدهی یا نتایج واقعی معاملات مطرح نمی‌شود. قابلیت‌ها و جزئیات فنی باید با بررسی کد منبع و مستندات فعلی ارزیابی شوند.">Keine Gewinnversprechen.</p></div>
+<div class="actions"><a class="btn primary" href="https://github.com/Toni618/trading-agent" target="_blank" rel="noopener" data-de="GitHub-Repository ansehen ↗" data-fa="مشاهده مخزن گیت‌هاب ↗">GitHub-Repository ansehen ↗</a><a class="btn" href="https://github.com/Toni618" target="_blank" rel="noopener" data-de="Entwicklerprofil ↗" data-fa="پروفایل توسعه‌دهنده ↗">Entwicklerprofil ↗</a></div>
 </div></section>
 <section class="section" id="contact"><div class="wrap">
-<div class="kicker">04 / Contact</div><h2>Ideas become projects through practice.</h2>
-<p class="intro">I am interested in software engineering, Python development, and the practical applications of artificial intelligence. Trader Agent is one step in a longer journey of learning, building, and sharing.</p>
-<div class="actions"><a class="btn primary" href="https://github.com/Toni618" target="_blank" rel="noopener">GitHub profile ↗</a><a class="btn" href="https://t.me/Nameton618" target="_blank" rel="noopener">Telegram ↗</a></div>
+<div class="kicker" data-de="04 / KONTAKT" data-fa="۰۴ / ارتباط">04 / KONTAKT</div>
+<h2 data-de="Aus Ideen werden Projekte." data-fa="ایده‌ها با تلاش به پروژه تبدیل می‌شوند.">Aus Ideen werden Projekte.</h2>
+<p class="intro" data-de="Ich interessiere mich für Softwareentwicklung, Python und praktische Anwendungen künstlicher Intelligenz. Trader Agent ist ein Schritt auf meinem Weg des Lernens, Entwickelns und Teilens." data-fa="به توسعه نرم‌افزار، پایتون و کاربردهای عملی هوش مصنوعی علاقه‌مندم. Trader Agent یکی از قدم‌های مسیر یادگیری، ساخت و به‌اشتراک‌گذاری تجربه‌های من است.">Ich interessiere mich für Softwareentwicklung.</p>
+<div class="actions"><a class="btn primary" href="https://github.com/Toni618" target="_blank" rel="noopener">GitHub ↗</a><a class="btn" href="https://t.me/Nameton618" target="_blank" rel="noopener">Telegram ↗</a></div>
 </div></section>
 </main>
-<footer class="wrap footer"><span>© 2026 Trader Agent — Independent software project</span><span>Built with curiosity and an engineering mindset.</span></footer>
+<footer class="wrap footer"><span data-de="© 2026 Trader Agent — Unabhängiges Softwareprojekt" data-fa="© ۲۰۲۶ Trader Agent — پروژه مستقل نرم‌افزاری">© 2026 Trader Agent</span><span data-de="Mit Neugier und technischem Denken entwickelt." data-fa="ساخته‌شده با کنجکاوی و تفکر مهندسی.">Mit Neugier entwickelt.</span></footer>
+<script>
+const toggle=document.getElementById('langToggle');
+function setLanguage(lang){
+ document.documentElement.lang=lang;
+ document.documentElement.dir=lang==='fa'?'rtl':'ltr';
+ document.querySelectorAll('[data-de]').forEach(el=>{
+  el.textContent=el.dataset[lang];
+ });
+ toggle.textContent=lang==='de'?'فارسی':'Deutsch';
+ localStorage.setItem('trader-agent-language',lang);
+}
+toggle.addEventListener('click',()=>setLanguage(document.documentElement.lang==='de'?'fa':'de'));
+setLanguage(localStorage.getItem('trader-agent-language')||'de');
+</script>
 </body>
 </html>
