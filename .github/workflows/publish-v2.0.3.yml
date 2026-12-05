@@ -1,4 +1,4 @@
-name: Publish Trader Agent 2.0.3
+name: Publish Trader Agent 2.0.4
 
 on:
   workflow_dispatch:
@@ -17,23 +17,23 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.SOURCE_REPO_TOKEN }}
         run: |
-          gh run download 47506187539 \
+          gh run download 47540525028 \
             --repo Toni618/trading-agent \
             --name TradingAgent-windows \
             --dir dist
           FILE="$(find dist -type f -iname '*.exe' | head -n 1)"
           test -n "$FILE" || { echo "EXE not found"; exit 1; }
-          mv "$FILE" dist/TradingAgent-2.0.3-Setup.exe
+          mv "$FILE" dist/TradingAgent-2.0.4-Setup.exe
 
       - name: Publish Release Asset
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create app-v2.0.3 \
-            dist/TradingAgent-2.0.3-Setup.exe \
+          gh release create app-v2.0.4 \
+            dist/TradingAgent-2.0.4-Setup.exe \
             --repo Toni618/trader-agent-site \
-            --title "Trader Agent 2.0.3" \
-            --notes "Trader Agent 2.0.3 Windows release"
+            --title "Trader Agent 2.0.4" \
+            --notes "Trader Agent 2.0.4 Windows release"
 
       - name: Update website links
         run: |
@@ -44,7 +44,7 @@ jobs:
           s = p.read_text()
           s, n = re.subn(
               r'https://github\.com/Toni618/trader-agent-site/releases/download/[^/" ]+/[^" ]+\.exe',
-              'https://github.com/Toni618/trader-agent-site/releases/download/app-v2.0.3/TradingAgent-2.0.3-Setup.exe',
+              'https://github.com/Toni618/trader-agent-site/releases/download/app-v2.0.4/TradingAgent-2.0.4-Setup.exe',
               s
           )
           if not n:
@@ -58,5 +58,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add index.html
-          git commit -m "Update Trader Agent download to v2.0.3"
+          git commit -m "Update Trader Agent download to v2.0.4"
           git push
